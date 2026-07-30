@@ -19,7 +19,7 @@
 
 **PowerShell 原生**。整个东西——HTTP 服务器、流式 API 客户端、文件对话框、会话存储——全在一个 `.ps1` 文件里，零外部依赖（除了从 CDN 加载 `marked.js` 渲染 Markdown）。大约 900 行，一个下午就能读完。
 
-尽管 PowerShell 是出了名的引号地狱、转义噩梦、管道玄学、变量作用域黑洞，但在这个项目里，这些不是 bug，是 feature。
+尽管 PowerShell 是出了名的引号地狱、转义噩梦、管道玄学、变量作用域黑洞——但在这个项目里，这些坑都已踩过填平，不再是 bug。
 ## 功能
 
 - **对接任何 OpenAI 兼容 API**（DeepSeek、OpenAI、Groq 等）
