@@ -1,0 +1,5 @@
+config.json
+sessions/
+picker.ps1
+*.tmp
+*.log
