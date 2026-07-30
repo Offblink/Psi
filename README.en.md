@@ -11,6 +11,8 @@ An experimental project. I was curious how AI coding agents work under the hood,
 
 One thing to be clear about: **Psi is just a harness, not an agent**. It has no name, no intelligence of its own. The thing in the chat that writes code, searches the web, and reads files — its soul comes from the LLM behind it. We shouldn't steal the model's credit.
 
+Lightweight is both its weakness and its strength. If you need to spin up a small agent on a Windows machine — no Node install, no Docker pull, no Python venv — Psi is a solid choice.
+
 ## Why a browser UI?
 
 Because rendering Markdown in a terminal is painful and I wanted readable code blocks. Yes, I know that makes it less hardcore. No, I'm not sorry.
