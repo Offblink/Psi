@@ -19,6 +19,7 @@ Because rendering Markdown in a terminal is painful and I wanted readable code b
 
 It's **PowerShell-native**. The entire thing — HTTP server, streaming API client, file dialog, session storage — is one `.ps1` file with zero external dependencies (okay, one CDN call for `marked.js` to render Markdown). It's about 900 lines. You can read the whole thing in an afternoon.
 
+Yes, PowerShell is infamous for its quoting hell, escape-sequence nightmares, pipeline voodoo, and variable-scope black holes. In this project, those aren't bugs — they're features.
 ## Features
 
 - **Chat with any OpenAI-compatible API** (DeepSeek, OpenAI, Groq, etc.)
