@@ -11,8 +11,6 @@ An experimental project. I was curious how AI coding agents work under the hood,
 
 One thing to be clear about: **Psi is just a harness, not an agent**. It has no name, no intelligence of its own. The thing in the chat that writes code, searches the web, and reads files — its soul comes from the LLM behind it. We shouldn't steal the model's credit.
 
-Lightweight is both its weakness and its strength. If you need to spin up a small agent on a Windows machine — no Node install, no Docker pull, no Python venv — Psi is a solid choice.
-
 ## Why a browser UI?
 
 Because rendering Markdown in a terminal is painful and I wanted readable code blocks. Yes, I know that makes it less hardcore. No, I'm not sorry.
@@ -22,6 +20,9 @@ Because rendering Markdown in a terminal is painful and I wanted readable code b
 It's **PowerShell-native**. The entire thing — HTTP server, streaming API client, file dialog, session storage — is one `.ps1` file with zero external dependencies (okay, one CDN call for `marked.js` to render Markdown). It's about 900 lines. You can read the whole thing in an afternoon.
 
 Yes, PowerShell is infamous for its quoting hell, escape-sequence nightmares, pipeline voodoo, and variable-scope black holes. In this project, those minefields have been walked through and defused — no longer bugs.
+
+Lightweight is both its weakness and its strength. If you need to spin up a small agent on a Windows machine — no Node install, no Docker pull, no Python venv — Psi is a solid choice.
+
 ## Features
 
 - **Chat with any OpenAI-compatible API** (DeepSeek, OpenAI, Groq, etc.)
