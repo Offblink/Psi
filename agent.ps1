@@ -208,7 +208,7 @@ function Invoke-Edit  { param([string]$Path,[string]$OldString,[string]$NewStrin
         $c=Get-Content $Path -Raw -Encoding UTF8 -ErrorAction Stop
         $cnt=([regex]::Matches($c,[regex]::Escape($OldString))).Count
         if($cnt -eq 0){ return Format-Error "old_string not found in $Path" }
-        if($cnt -gt 1){ return Format-Error "old_string matches $cnt times 鈥?must be unique. Include more context." }
+        if($cnt -gt 1){ return Format-Error "old_string matches $cnt times —must be unique. Include more context." }
         Set-Content $Path ($c.Replace($OldString,$NewString)) -Encoding UTF8 -NoNewline -ErrorAction Stop
         return "Edited $Path (1 replacement)"
     } catch { return Format-Error $_.Exception.Message }
